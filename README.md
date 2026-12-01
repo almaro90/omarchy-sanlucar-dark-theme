@@ -33,4 +33,4 @@ Window borders run from sun orange to afterglow pink. Icons use Yaru-dark.
 
 ## Backgrounds
 
-The default is a pixel-art view of the river mouth at sunset. There is also a painted view of the same scene made for this theme. The rest are photos from Wikimedia Commons, released under CC BY-SA. Sources and licenses are listed in [CREDITS.txt](CREDITS.txt).
+The default is a pixel-art view of the river mouth at sunset. There are also painted views made for this theme: the same scene with boats and flamingos, and a sherry bodega looking over the river at dusk. Every background was made for this theme; see [CREDITS.txt](CREDITS.txt).
